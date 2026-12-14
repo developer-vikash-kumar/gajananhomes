@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shree Gajanan Homes pvt. Ltd.</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar scrolled">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"><img src="logo2.jpg" alt="logo"></div>
+        <div>Shree <span>Gajanan </span> Homes</div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#properties">Properties</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <!-- <li><a href="index.html#calculator">Calculator</a></li> -->
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn-primary btn-sm"><i class="fa-solid fa-phone"></i> Schedule Visit</a>
+        <button class="mobile-toggle" aria-label="Toggle navigation menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="section-tag"><i class="fa-solid fa-building-columns"></i> Curated Collection</div>
+      <h1>Our Premier <span class="text-gold">Projects & Estates</span></h1>
+      <p>Explore an elite selection of residential villas, sky penthouses, and commercial landmarks curated by Amit Kumar</p>
+    </div>
+  </section>
+
+  <!-- Portfolio Grid Section -->
+  <section class="section properties-section">
+    <div class="container">
+      <!-- Controls -->
+      <div class="filter-controls-wrapper">
+        <div class="filter-tabs">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="villa">Luxury Villas</button>
+          <button class="filter-btn" data-filter="penthouse">Penthouses</button>
+          <button class="filter-btn" data-filter="apartment">Apartments</button>
+          <button class="filter-btn" data-filter="commercial">Commercial</button>
+        </div>
+
+        <div class="sort-wrapper">
+          <label for="sortSelect"><i class="fa-solid fa-arrow-down-short-wide"></i> Sort By:</label>
+          <select id="sortSelect" class="sort-select">
+            <option value="featured">Featured First</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="area">Square Footage</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Properties Grid -->
+      <div class="properties-grid" id="propertyGrid">
+        <!-- Injected dynamically by script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Property Detail Modal -->
+  <div class="modal-overlay" id="propertyModal">
+    <div class="modal-content">
+      <button class="modal-close-btn" id="closeModalBtn" aria-label="Close modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="modal-body">
+        <div class="modal-image-wrapper">
+          <img id="modalImg" src="" alt="Property detail" />
+          <span class="badge-tag" id="modalBadge">Featured</span>
+          <div class="price-pill" id="modalPrice">$0</div>
+        </div>
+
+        <div class="modal-info-wrap">
+          <h2 id="modalTitle" style="font-size: 2rem; margin-bottom: 8px;">Property Title</h2>
+          <p id="modalLocation" style="color: var(--text-secondary); margin-bottom: 20px;"><i class="fa-solid fa-location-dot"></i> Location</p>
+
+          <p id="modalDesc" style="color: #cbd5e1; line-height: 1.7; font-size: 1.05rem;">Description goes here...</p>
+
+          <div class="modal-specs-grid">
+            <div class="spec-item">
+              <i class="fa-solid fa-bed"></i>
+              <div>
+                <strong id="modalBeds">4 Beds</strong>
+                <p style="font-size: 0.75rem; color: var(--text-muted);">Bedrooms</p>
+              </div>
+            </div>
+            <div class="spec-item">
+              <i class="fa-solid fa-bath"></i>
+              <div>
+                <strong id="modalBaths">5 Baths</strong>
+                <p style="font-size: 0.75rem; color: var(--text-muted);">Bathrooms</p>
+              </div>
+            </div>
+            <div class="spec-item">
+              <i class="fa-solid fa-ruler-combined"></i>
+              <div>
+                <strong id="modalSqft">6,000 sq ft</strong>
+                <p style="font-size: 0.75rem; color: var(--text-muted);">Living Area</p>
+              </div>
+            </div>
+            <div class="spec-item">
+              <i class="fa-solid fa-shield-halved"></i>
+              <div>
+                <strong>Verified</strong>
+                <p style="font-size: 0.75rem; color: var(--text-muted);">Title Clear</p>
+              </div>
+            </div>
+          </div>
+
+          <h4 style="margin-bottom: 12px; color: #140101;">Key Amenities & Features</h4>
+          <div class="amenities-list" id="modalAmenities">
+            <!-- Rendered by JS -->
+          </div>
+
+          <div style="display: flex; gap: 15px;">
+            <button class="btn btn-primary" id="modalBookBtn" style="flex: 1;">
+              <i class="fa-solid fa-calendar-check"></i> Book Private Walkthrough
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container"></div>
+
+    <a
+  href="https://wa.me/+917903183828?text=Hello%20Shree%20Gajanan%20Homes%2C%20I%20am%20interested%20in%20your%20property."
+  class="whatsapp-float"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  <img
+    src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+    alt="WhatsApp"
+  />
+</a>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon"><img src="logo2.jpg" alt="Logo"></div>
+            <div>Shree <span>Gajanan</span> Homes</div>
+          </a>
+          <p>Providing exceptional architectural acquisitions, ultra-luxury villas, and confidential real estate advisory worldwide.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html">All Projects</a></li>
+            <li><a href="about.html">About SGH Pvt.Ltd. & Amit Kumar</a></li>
+            <li><a href="contact.html">Contact Advisory</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Property Types</h4>
+          <ul class="footer-links">
+            <li><a href="projects.html">Luxury Villas</a></li>
+            <li><a href="projects.html">Sky Penthouses</a></li>
+            <li><a href="projects.html">Modern Apartments</a></li>
+            <li><a href="projects.html">Commercial Plots</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>VIP Portfolio Club</h4>
+          <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 12px;">Subscribe for exclusive quarterly off-market investment briefs.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Your executive email" required />
+            <button type="submit"><i class="fa-solid fa-arrow-right"></i></button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© Shree Gajanan Homes pvt. Ltd. & Amit Kumar Real Estate Advisory. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

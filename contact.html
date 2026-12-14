@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shree Gajanan Homes pvt. Ltd.</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar scrolled">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"><img src="logo2.jpg" alt="Logo img"></div>
+        <div>Shree <span>Gajanan </span> Homes</div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#properties">Properties</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <!-- <li><a href="index.html#calculator">Calculator</a></li> -->
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn-primary btn-sm"><i class="fa-solid fa-phone"></i> Schedule Visit</a>
+        <button class="mobile-toggle" aria-label="Toggle navigation menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="section-tag"><i class="fa-solid fa-headset"></i> VIP Client Advisory</div>
+      <h1>Connect With Our <span class="text-gold">Private Concierge</span></h1>
+      <p>Whether inquiring about off-market trophy assets or scheduling an exclusive estate walkthrough, our senior partners are at your service.</p>
+    </div>
+  </section>
+
+  <!-- Main Contact Section -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="contact-layout">
+        <!-- Info Cards -->
+        <div class="contact-info-panel">
+          <div class="info-card">
+            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+            <div class="info-content">
+              <h4>Direct Inquiries</h4>
+              <p>+917903183828</p>
+              <p style="font-size: 0.85rem; color: var(--gold-primary); margin-top: 4px;">Direct Line: AMIT KUMAR Advisory</p>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div class="info-content">
+              <h4>Concierge Email</h4>
+              <!-- <p>vikash931834@gmail.com</p> -->
+              <p style="font-size: 0.85rem; color: var(--text-secondary);">inquiry@ gajananhomes1@gmail.com</p>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="info-content">
+              <h4>Headquarters</h4>
+              <p>Shree Gajanan Homes Office </p>
+              <p style="font-size: 0.85rem; color: var(--text-secondary);">Bhoothnath Kankarbagh Patna Bihar 80020 </p>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <div class="info-content">
+              <h4>Confidentiality Guarantee</h4>
+              <p style="font-size: 0.9rem; color: var(--text-secondary);">All communications are protected under strict non-disclosure agreements to preserve client privacy.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Booking Form -->
+        <div class="contact-form-container">
+          <h3 style="font-size: 1.8rem; margin-bottom: 8px;">Request Private Consultation</h3>
+          <p style="color: var(--text-secondary); margin-bottom: 24px; font-size: 0.95rem;">Fill in your details below and Amit Ji will contact you promptly.</p>
+
+          <form id="mainContactForm">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="contactName">Full Name *</label>
+                <input type="text" id="contactName" class="form-control" placeholder="e.g. Amit Kumar" required />
+              </div>
+
+              <div class="form-group">
+                <label for="contactEmail">Email Address *</label>
+                <input type="email" id="contactEmail" class="form-control" placeholder="example@gmail.com" required />
+              </div>
+
+              <div class="form-group">
+                <label for="contactPhone">Phone Number *</label>
+                <input type="tel" id="contactPhone" class="form-control" placeholder="(+91) 7903183828 " required />
+              </div>
+
+              <div class="form-group">
+                <label for="contactPropertySelect">Area of Interest</label>
+                <select id="contactPropertySelect" class="form-control">
+                  <option value="Luxury Villa Acquisition">Luxury Villa Acquisition</option>
+                  <option value="Sky Penthouse Inquiries">Sky Penthouse Inquiries</option>
+                  <option value="Commercial Landmark Investment">Commercial Landmark Investment</option>
+                  <option value="Off-Market Private Portfolio">Off-Market Private Portfolio</option>
+                  <option value="Asset Valuation & Listing">Asset Valuation & Listing</option>
+                </select>
+              </div>
+
+              <div class="form-group form-group-full">
+                <label for="contactMessage">Message / Specific Requirements</label>
+                <textarea id="contactMessage" class="form-control" placeholder="Please share your preferred investment budget, target location, or schedule..."></textarea>
+              </div>
+
+              <div class="form-group form-group-full">
+                <button type="submit" class="btn btn-primary" style="width: 100%;">
+                  <i class="fa-solid fa-paper-plane"></i> Send VIP Request
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag"><i class="fa-solid fa-circle-question"></i> Client Inquiries</div>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-subtitle">Common queries regarding our VIP private acquisition process.</p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 25px; max-width: 1000px; margin: 0 auto;">
+        <div class="feature-card">
+          <h4 style="font-size: 1.15rem; color: var(--gold-primary); margin-bottom: 8px;">How are off-market listings handled?</h4>
+          <p style="color: var(--text-secondary); font-size: 0.95rem;">Off-market properties are shared only with pre-vetted buyers who execute mutual non-disclosure agreements, protecting owner privacy.</p>
+        </div>
+
+        <div class="feature-card">
+          <h4 style="font-size: 1.15rem; color: var(--gold-primary); margin-bottom: 8px;">Can you arrange remote virtual walkthroughs?</h4>
+          <p style="color: var(--text-secondary); font-size: 0.95rem;">Yes, we offer 4K live guided virtual walkthroughs, architectural drone scans, and 3D architectural floor plans for international clients.</p>
+        </div>
+
+        <div class="feature-card">
+          <h4 style="font-size: 1.15rem; color: var(--gold-primary); margin-bottom: 8px;">Do you assist with financing & escrow?</h4>
+          <p style="color: var(--text-secondary); font-size: 0.95rem;">Our advisory partners with leading private banks and international escrow attorneys to facilitate seamless cross-border closing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="toast-container"></div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon"><img src="logo2.jpg" alt="Logo"></div>
+            <div>Shree<span>Gajanan</span>Homes</div>
+          </a>
+          <p>Providing exceptional architectural acquisitions, ultra-luxury villas, and confidential real estate advisory worldwide.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html">All Projects</a></li>
+            <li><a href="about.html">About Amit</a></li>
+            <li><a href="contact.html">Contact Advisory</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Property Types</h4>
+          <ul class="footer-links">
+            <li><a href="projects.html">Luxury Villas</a></li>
+            <li><a href="projects.html">Sky Penthouses</a></li>
+            <li><a href="projects.html">Modern Apartments</a></li>
+            <li><a href="projects.html">Commercial Landmarks</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>VIP Portfolio Club</h4>
+          <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 12px;">Subscribe for exclusive quarterly off-market investment briefs.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Your executive email" required />
+            <button type="submit"><i class="fa-solid fa-arrow-right"></i></button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© Shree Gajanan Homes pvt. Ltd. & Amit Kumar Real Estate Advisory. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <a
+    href="https://wa.me/+917903183828?text=Hello%20Shree%20Gajanan%20Homes%2C%20I%20am%20interested%20in%20your%20property."
+
+  class="whatsapp-float"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  <img
+    src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+    alt="WhatsApp"
+  />
+</a>
+</body>
+</html>
